@@ -1,3 +1,7 @@
+## 📊 Preview do Dashboard
+
+![Dashboard](outputs/dashboard.html)
+
 \# 🛡️ Cyber Threat Intelligence Dashboard
 
 
